@@ -1,0 +1,36 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/uploads/
+backend/indexes/
+backend/metadata/
+backend/instance/
+frontend/node_modules/
+frontend/dist/
+
+# Environment
+backend/.env
+
+# Database
+backend/instance/database.db
+
+# Generated RAG files
+backend/indexes/*.index
+backend/metadata/*.pkl
+
+# Uploaded files
+backend/uploads/*
+
+# Node
+frontend/node_modules/
+
+# Vite
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

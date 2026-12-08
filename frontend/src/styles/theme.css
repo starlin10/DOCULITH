@@ -1,0 +1,49 @@
+:root {
+  --font-sans: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+
+  --color-bg-deep: #f5f7fb;
+  --color-bg-mid: #f5f7fb;
+  --color-bg-soft: #f5f7fb;
+
+  --color-primary: #4459c7;
+  --color-primary-light: #4459c7;
+  --color-primary-dark: #3044ad;
+  --color-accent: #2a7187;
+  --color-accent-soft: #2a7187;
+  --color-violet: #a855f7;
+  --color-success: #16815d;
+  --color-danger: #b73d46;
+
+  --color-text: #273247;
+  --color-text-muted: #657187;
+  --color-text-dim: #79859a;
+  --color-heading: #172238;
+
+  --glass-bg: #ffffff;
+  --glass-bg-strong: #ffffff;
+  --glass-border: #e4e8f0;
+  --glass-border-hover: #c7d0e5;
+
+  --gradient-primary: linear-gradient(135deg, #5268d1, #394eaf);
+  --gradient-surface: #ffffff;
+  --gradient-text: linear-gradient(135deg, #243a74, #4459c7);
+
+  --shadow-sm: 0 1px 3px rgba(25, 38, 66, 0.06);
+  --shadow-md: 0 8px 24px rgba(25, 38, 66, 0.07);
+  --shadow-lg: 0 18px 48px rgba(25, 38, 66, 0.1);
+  --shadow-glow: none;
+  --shadow-glow-accent: none;
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --sidebar-width: 260px;
+  --navbar-height: 68px;
+
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}

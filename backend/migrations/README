@@ -1,0 +1,6 @@
+For an empty database, run `flask --app wsgi db upgrade`.
+
+For an existing database, take and verify a backup, compare its tables with
+the migration, then run `flask --app wsgi db stamp 0001_initial_schema` once.
+Stamping records the baseline without changing application rows. Never run
+the initial upgrade against a populated, unstamped database.
